@@ -12,11 +12,11 @@ A single-level, side-scrolling Mario-style platform game for DOS. The objective 
 
 Complete the roll numbers and actual module contributions before submission. Use the full official names if different from the title-screen names.
 
-| Name | Roll number | Modules built |
+| Name | Roll number |
 | --- | --- | --- |
-| M Ahmad | [Enter roll number] | [Enter actual modules] |
-| M Inshal | [Enter roll number] | [Enter actual modules] |
-| Abdul Basit | [Enter roll number] | [Enter actual modules] |
+| M Ahmad | 25F-0503 |
+| M Inshal | 25F-0774 | 
+| Abdul Basit | 25F-0778 |
 
 ## Repository files
 
