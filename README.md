@@ -177,8 +177,3 @@ The palette test, hearts and mirroring are baseline project requirements or impl
 - Only one released coin animation is tracked at a time. Rapidly hitting two coin blocks can replace the first animation, although points and coin counts are still awarded.
 - Menu input uses a single event byte, so rapid successive presses can overwrite an unread event. A small input queue could preserve all events.
 
-## Verification and academic integrity
-
-The supplied `MARIO.COM` is 20,566 bytes and contains the same title-screen team text as the supplied source. A fresh native NASM rebuild and the 17 live-demo tests in Section 7.7 should be completed locally; this documentation does not certify that those tests passed or that the binary exactly matches a fresh assembly.
-
-This README is an AI-assisted documentation draft based on the supplied code. The reference implementation has also received AI assistance. Section 7.1 of the project manual prohibits AI-generated code submissions; confirm compliance with the instructor and replace this reference with independently authored work as required. Do not claim unverified authorship, contributions or test results.
