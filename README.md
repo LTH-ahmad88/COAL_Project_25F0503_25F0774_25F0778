@@ -182,10 +182,3 @@ The palette test, hearts and mirroring are baseline project requirements or impl
 The supplied `MARIO.COM` is 20,566 bytes and contains the same title-screen team text as the supplied source. A fresh native NASM rebuild and the 17 live-demo tests in Section 7.7 should be completed locally; this documentation does not certify that those tests passed or that the binary exactly matches a fresh assembly.
 
 This README is an AI-assisted documentation draft based on the supplied code. The reference implementation has also received AI assistance. Section 7.1 of the project manual prohibits AI-generated code submissions; confirm compliance with the instructor and replace this reference with independently authored work as required. Do not claim unverified authorship, contributions or test results.
-
-## References
-
-- EL2003 COAL Semester Project — Super Mario Engine, project manual, Sections 5–7 and Appendices A and C.
-- Belal Hashmi, *Assembly Language Programming*, Chapters 1–8.
-
-Add any additional sources actually used by the team.
